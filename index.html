@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tôm Đại Hiệp + Đội Thợ Coding - Hệ thống Multi-Agent Orchestration điều phối các coding agents một cách thông minh và hiệu quả.">
+    <title>Tôm Đại Hiệp + Đội Thợ Coding | Multi-Agent Orchestration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HERO Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="container">
+            <div class="hero-badge">🦐 Multi-Agent System v1.0</div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Tôm Đại Hiệp</span>
+                <span class="hero-plus">+</span>
+                <span>Đội Thợ Coding</span>
+            </h1>
+            <p class="hero-subtitle">Hệ thống Multi-Agent Orchestration</p>
+            
+            <div class="architecture-diagram">
+                <pre class="ascii-art">
+┌─────────────────────────────────────────────────────────────┐
+│                         USER (Sếp)                          │
+└─────────────────────────┬───────────────────────────────────┘
+                          │
+                          ▼
+┌─────────────────────────────────────────────────────────────┐
+│                    TÔM ĐẠI HIỆP (Pi)                        │
+│  ┌─────────────────────────────────────────────────────┐    │
+│  │  • Task Analysis & Decomposition                    │    │
+│  │  • Agent Selection & Routing                        │    │
+│  │  • Result Aggregation & QA                          │    │
+│  └─────────────────────────────────────────────────────┘    │
+└─────────────────────────┬───────────────────────────────────┘
+                          │
+          ┌───────────────┼───────────────┐
+          │               │               │
+          ▼               ▼               ▼
+    ┌───────────┐   ┌───────────┐   ┌───────────┐
+    │ CODEX CLI │   │CLAUDE CODE│   │GEMINI CLI │
+    │ (GPT-5.2) │   │(Opus 4.5) │   │           │
+    └───────────┘   └───────────┘   └───────────┘
+                </pre>
+            </div>
+            
+            <a href="#problem" class="scroll-indicator">
+                <span>Khám phá</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- VẤN ĐỀ Section -->
+    <section id="problem" class="section problem">
+        <div class="container">
+            <h2 class="section-title">Tại sao cần <span class="gradient-text">Multi-Agent</span>?</h2>
+            <div class="pain-points">
+                <div class="pain-card glass-card">
+                    <div class="pain-icon">🤯</div>
+                    <h3>Quá Tải Context</h3>
+                    <p>Một agent không thể giữ toàn bộ codebase trong context. Dự án lớn = mất thông tin quan trọng.</p>
+                </div>
+                <div class="pain-card glass-card">
+                    <div class="pain-icon">⚡</div>
+                    <h3>Tốc Độ vs Chất Lượng</h3>
+                    <p>Agent nhanh thì thiếu sâu. Agent sâu thì chậm. Không có "one size fits all".</p>
+                </div>
+                <div class="pain-card glass-card">
+                    <div class="pain-icon">🔄</div>
+                    <h3>Điểm Đơn Thất Bại</h3>
+                    <p>Một agent down = công việc dừng. Không có backup, không có failover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GIẢI PHÁP Section -->
+    <section id="solution" class="section solution">
+        <div class="container">
+            <h2 class="section-title"><span class="gradient-text">Adaptive Supervisor</span> Pattern</h2>
+            <p class="section-desc">Tôm Đại Hiệp đóng vai trò điều phối trung tâm, phân tích task và chọn agent phù hợp nhất.</p>
+            
+            <div class="solution-diagram">
+                <div class="diagram-flow">
+                    <div class="flow-node user-node">
+                        <span class="node-icon">👤</span>
+                        <span class="node-label">User Request</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-node supervisor-node">
+                        <span class="node-icon">🦐</span>
+                        <span class="node-label">Tôm (Supervisor)</span>
+                        <div class="node-tasks">
+                            <span>Phân tích</span>
+                            <span>Điều phối</span>
+                            <span>QA</span>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-branches">
+                        <div class="branch">
+                            <div class="branch-line"></div>
+                            <div class="flow-node agent-node codex">
+                                <span class="node-label">Codex</span>
+                            </div>
+                        </div>
+                        <div class="branch">
+                            <div class="branch-line"></div>
+                            <div class="flow-node agent-node claude">
+                                <span class="node-label">Claude</span>
+                            </div>
+                        </div>
+                        <div class="branch">
+                            <div class="branch-line"></div>
+                            <div class="flow-node agent-node gemini">
+                                <span class="node-label">Gemini</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature glass-card">
+                    <div class="feature-icon">🎯</div>
+                    <h4>Kiểm Soát Tập Trung</h4>
+                    <p>Một điểm quản lý, dễ debug và monitor</p>
+                </div>
+                <div class="feature glass-card">
+                    <div class="feature-icon">🔀</div>
+                    <h4>Dynamic Routing</h4>
+                    <p>Tự động chọn agent dựa trên task</p>
+                </div>
+                <div class="feature glass-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h4>Error Recovery</h4>
+                    <p>Retry, reassign, escalate thông minh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ĐỘI THỢ Section -->
+    <section id="team" class="section team">
+        <div class="container">
+            <h2 class="section-title">Đội <span class="gradient-text">Thợ Coding</span></h2>
+            <p class="section-desc">Mỗi agent có thế mạnh riêng, phù hợp với từng loại task khác nhau.</p>
+            
+            <div class="team-grid">
+                <div class="agent-card glass-card codex-card">
+                    <div class="agent-header">
+                        <div class="agent-avatar">⚡</div>
+                        <div class="agent-info">
+                            <h3>Codex CLI</h3>
+                            <span class="agent-model">GPT-5.2</span>
+                        </div>
+                    </div>
+                    <div class="agent-tags">
+                        <span class="tag">Nhanh</span>
+                        <span class="tag">Iteration</span>
+                    </div>
+                    <div class="agent-best">
+                        <h4>Tốt nhất cho:</h4>
+                        <ul>
+                            <li>Quick fixes</li>
+                            <li>Refactoring code</li>
+                            <li>Viết tests</li>
+                            <li>Implement features đã định nghĩa</li>
+                        </ul>
+                    </div>
+                    <div class="agent-context">Context: ~128k tokens</div>
+                </div>
+                
+                <div class="agent-card glass-card claude-card">
+                    <div class="agent-header">
+                        <div class="agent-avatar">🧠</div>
+                        <div class="agent-info">
+                            <h3>Claude Code</h3>
+                            <span class="agent-model">Opus 4.5</span>
+                        </div>
+                    </div>
+                    <div class="agent-tags">
+                        <span class="tag">Sâu</span>
+                        <span class="tag">Reasoning</span>
+                    </div>
+                    <div class="agent-best">
+                        <h4>Tốt nhất cho:</h4>
+                        <ul>
+                            <li>Architecture design</li>
+                            <li>Complex debugging</li>
+                            <li>Code review</li>
+                            <li>Refactoring hệ thống lớn</li>
+                        </ul>
+                    </div>
+                    <div class="agent-context">Context: ~200k tokens</div>
+                </div>
+                
+                <div class="agent-card glass-card gemini-card">
+                    <div class="agent-header">
+                        <div class="agent-avatar">🌐</div>
+                        <div class="agent-info">
+                            <h3>Gemini CLI</h3>
+                            <span class="agent-model">Gemini Pro</span>
+                        </div>
+                    </div>
+                    <div class="agent-tags">
+                        <span class="tag">Long Context</span>
+                        <span class="tag">Multimodal</span>
+                    </div>
+                    <div class="agent-best">
+                        <h4>Tốt nhất cho:</h4>
+                        <ul>
+                            <li>Phân tích codebase lớn</li>
+                            <li>Documentation</li>
+                            <li>Legacy code understanding</li>
+                            <li>Tasks liên quan hình ảnh</li>
+                        </ul>
+                    </div>
+                    <div class="agent-context">Context: 1M+ tokens</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUY TRÌNH Section -->
+    <section id="workflow" class="section workflow">
+        <div class="container">
+            <h2 class="section-title">Cách <span class="gradient-text">Hoạt Động</span></h2>
+            
+            <div class="workflow-steps">
+                <div class="step" data-step="1">
+                    <div class="step-number">01</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">📥</div>
+                        <h3>Nhận Task</h3>
+                        <p>Sếp giao việc cho Tôm Đại Hiệp</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="step" data-step="2">
+                    <div class="step-number">02</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">🔍</div>
+                        <h3>Phân Tích</h3>
+                        <p>Đánh giá complexity, scope, dependencies</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="step" data-step="3">
+                    <div class="step-number">03</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">🎯</div>
+                        <h3>Điều Phối</h3>
+                        <p>Chọn agent phù hợp, giao context</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="step" data-step="4">
+                    <div class="step-number">04</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">⚙️</div>
+                        <h3>Thực Thi</h3>
+                        <p>Agent làm việc, monitor progress</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="step" data-step="5">
+                    <div class="step-number">05</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">✅</div>
+                        <h3>QA</h3>
+                        <p>Review output, aggregate kết quả</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHÂN CÔNG Section -->
+    <section id="delegation" class="section delegation">
+        <div class="container">
+            <h2 class="section-title">Ma Trận <span class="gradient-text">Phân Công</span></h2>
+            <p class="section-desc">Khi nào dùng agent nào? Đây là hướng dẫn nhanh.</p>
+            
+            <div class="matrix-container glass-card">
+                <div class="matrix-header">
+                    <div class="matrix-cell header-cell">Loại Task</div>
+                    <div class="matrix-cell header-cell">Codex CLI</div>
+                    <div class="matrix-cell header-cell">Claude Code</div>
+                    <div class="matrix-cell header-cell">Gemini CLI</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Quick fixes</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                    <div class="matrix-cell rating low">⭐</div>
+                    <div class="matrix-cell rating low">⭐</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Refactoring</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Architecture</div>
+                    <div class="matrix-cell rating low">⭐</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Complex Debug</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Large Codebase</div>
+                    <div class="matrix-cell rating low">⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                </div>
+                
+                <div class="matrix-row">
+                    <div class="matrix-cell task-cell">Documentation</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                    <div class="matrix-cell rating medium">⭐⭐</div>
+                    <div class="matrix-cell rating high">⭐⭐⭐</div>
+                </div>
+            </div>
+            
+            <div class="routing-rules glass-card">
+                <h3>🎯 Routing Rules</h3>
+                <div class="rules-list">
+                    <div class="rule">
+                        <span class="rule-condition">Context &gt; 100k tokens</span>
+                        <span class="rule-arrow">→</span>
+                        <span class="rule-agent gemini">Gemini CLI</span>
+                    </div>
+                    <div class="rule">
+                        <span class="rule-condition">Architecture / High Complexity</span>
+                        <span class="rule-arrow">→</span>
+                        <span class="rule-agent claude">Claude Code</span>
+                    </div>
+                    <div class="rule">
+                        <span class="rule-condition">Quick Fix / Refactor</span>
+                        <span class="rule-arrow">→</span>
+                        <span class="rule-agent codex">Codex CLI</span>
+                    </div>
+                    <div class="rule">
+                        <span class="rule-condition">Simple Task</span>
+                        <span class="rule-arrow">→</span>
+                        <span class="rule-agent tom">Tôm Direct</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRIỂN KHAI Section -->
+    <section id="roadmap" class="section roadmap">
+        <div class="container">
+            <h2 class="section-title">Lộ Trình <span class="gradient-text">Triển Khai</span></h2>
+            
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="phase" data-phase="1">
+                    <div class="phase-marker">
+                        <span class="phase-icon">🏗️</span>
+                    </div>
+                    <div class="phase-content glass-card">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 1</span>
+                            <span class="phase-time">Tuần 1</span>
+                        </div>
+                        <h3>Foundation</h3>
+                        <ul>
+                            <li>Tạo agent session manager</li>
+                            <li>Định nghĩa communication protocol</li>
+                            <li>Tạo context file templates</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="phase" data-phase="2">
+                    <div class="phase-marker">
+                        <span class="phase-icon">🔀</span>
+                    </div>
+                    <div class="phase-content glass-card">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 2</span>
+                            <span class="phase-time">Tuần 2</span>
+                        </div>
+                        <h3>Routing</h3>
+                        <ul>
+                            <li>Implement task analyzer</li>
+                            <li>Implement agent router</li>
+                            <li>Test với simple tasks</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="phase" data-phase="3">
+                    <div class="phase-marker">
+                        <span class="phase-icon">🎼</span>
+                    </div>
+                    <div class="phase-content glass-card">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 3</span>
+                            <span class="phase-time">Tuần 3</span>
+                        </div>
+                        <h3>Orchestration</h3>
+                        <ul>
+                            <li>Task decomposition</li>
+                            <li>Multi-agent coordination</li>
+                            <li>Progress tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="phase" data-phase="4">
+                    <div class="phase-marker">
+                        <span class="phase-icon">🛡️</span>
+                    </div>
+                    <div class="phase-content glass-card">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 4</span>
+                            <span class="phase-time">Tuần 4</span>
+                        </div>
+                        <h3>Reliability</h3>
+                        <ul>
+                            <li>Error handling & retry</li>
+                            <li>Quality assurance</li>
+                            <li>Logging & debugging</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">🦐</span>
+                    <span class="footer-title">Tôm Đại Hiệp</span>
+                </div>
+                <p class="footer-tagline">Multi-Agent Orchestration System</p>
+                <div class="footer-meta">
+                    <span>Version 1.0</span>
+                    <span class="divider">•</span>
+                    <span>February 2026</span>
+                </div>
+                <p class="footer-credit">Thiết kế bởi Tôm Đại Hiệp 🦐</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
