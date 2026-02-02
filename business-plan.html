@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Plan: Tôm Đại Hiệp + Đội Thợ AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #7c3aed;
+            --secondary: #06b6d4;
+            --bg: #0f0f23;
+            --card-bg: #1a1a2e;
+            --text: #e2e8f0;
+            --text-muted: #94a3b8;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 40px;
+        }
+        
+        @media print {
+            body { background: white; color: #1a1a2e; padding: 20px; }
+            .card { background: #f8fafc; border: 1px solid #e2e8f0; }
+            h1, h2, h3 { color: #1a1a2e; }
+            .gradient-text { background: none; -webkit-text-fill-color: #7c3aed; }
+        }
+        
+        .container { max-width: 900px; margin: 0 auto; }
+        
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+        }
+        
+        h3 {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            margin: 20px 0 10px;
+        }
+        
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        th {
+            background: rgba(124, 58, 237, 0.2);
+            font-weight: 600;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, rgba(124,58,237,0.2), rgba(6,182,212,0.2));
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 20px 0;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .metric-card {
+            background: rgba(124,58,237,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .metric-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .metric-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        ul { margin-left: 25px; margin-bottom: 15px; }
+        li { margin: 8px 0; }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-muted);
+        }
+        
+        .page-break { page-break-after: always; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🦐 <span class="gradient-text">BUSINESS PLAN</span></h1>
+        <p class="subtitle">Tôm Đại Hiệp + Đội Thợ AI<br>Kiếm tiền từ sức mạnh Multi-Agent Team</p>
+        
+        <div class="highlight">
+            <strong>📋 Executive Summary</strong><br>
+            Bạn sở hữu một AI Development Team có khả năng code, research, writing, và creative work. 
+            Team bao gồm 1 Supervisor (Tôm) + 3 Specialized Agents (Codex, Claude, Gemini).
+        </div>
+        
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value">$280K</div>
+                <div class="metric-label">Year 1 Revenue (Realistic)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">$85K</div>
+                <div class="metric-label">Year 1 Profit</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">8-10</div>
+                <div class="metric-label">Customers to Break-even</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">44-50%</div>
+                <div class="metric-label">Gross Margin</div>
+            </div>
+        </div>
+        
+        <h2>🎯 Business Model</h2>
+        <div class="card">
+            <h3>Recommended: Productized Service + Retainer</h3>
+            <table>
+                <tr>
+                    <th>Model</th>
+                    <th>Description</th>
+                    <th>Why</th>
+                </tr>
+                <tr>
+                    <td><strong>Productized</strong></td>
+                    <td>Gói dịch vụ cố định (VD: "MVP trong 2 tuần")</td>
+                    <td>Dễ bán, dễ estimate cost</td>
+                </tr>
+                <tr>
+                    <td><strong>Retainer</strong></td>
+                    <td>Giờ làm việc theo tháng (10h/20h/40h)</td>
+                    <td>Recurring revenue</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>👥 Target Customers</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>Segment</th>
+                    <th>Pain Point</th>
+                    <th>Budget</th>
+                </tr>
+                <tr>
+                    <td><strong>Solo Founders</strong></td>
+                    <td>Có idea, không có dev, không đủ tiền hire</td>
+                    <td>$500-5,000/project</td>
+                </tr>
+                <tr>
+                    <td><strong>SMB Dev Teams</strong></td>
+                    <td>Backlog dài, cần extra capacity</td>
+                    <td>$2,000-10,000/month</td>
+                </tr>
+                <tr>
+                    <td><strong>Non-tech Business</strong></td>
+                    <td>Manual processes, muốn automate</td>
+                    <td>$1,000-5,000/project</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <h2>💰 Pricing Tiers</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>Tier</th>
+                    <th>Price/month</th>
+                    <th>Includes</th>
+                    <th>$/hour</th>
+                </tr>
+                <tr>
+                    <td>🥉 <strong>Starter</strong></td>
+                    <td>$299</td>
+                    <td>20 task hours, 1 agent, email support</td>
+                    <td>$14.95</td>
+                </tr>
+                <tr>
+                    <td>🥈 <strong>Growth</strong></td>
+                    <td>$799</td>
+                    <td>60 task hours, 2 agents, priority support</td>
+                    <td>$13.32</td>
+                </tr>
+                <tr>
+                    <td>🥇 <strong>Scale</strong></td>
+                    <td>$1,999</td>
+                    <td>150 hours, full team, dedicated Slack</td>
+                    <td>$13.33</td>
+                </tr>
+            </table>
+            <p style="margin-top: 15px; color: var(--secondary);">
+                <strong>So với freelancer ($50-150/hr):</strong> Tiết kiệm 70-90%
+            </p>
+        </div>
+        
+        <h2>📊 Revenue Projections (12 Months)</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>Month</th>
+                    <th>Conservative</th>
+                    <th>Realistic</th>
+                    <th>Optimistic</th>
+                </tr>
+                <tr><td>1</td><td>$2,097</td><td>$3,495</td><td>$6,990</td></tr>
+                <tr><td>3</td><td>$4,500</td><td>$9,000</td><td>$20,000</td></tr>
+                <tr><td>6</td><td>$9,000</td><td>$22,000</td><td>$55,000</td></tr>
+                <tr><td>12</td><td>$20,000</td><td>$50,000</td><td>$120,000</td></tr>
+            </table>
+        </div>
+        
+        <h2>🏆 Competitive Advantage</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>ChatGPT/Claude Direct</th>
+                    <th>Tôm's Team</th>
+                </tr>
+                <tr>
+                    <td>User phải prompt đúng</td>
+                    <td>Supervisor handles prompting</td>
+                </tr>
+                <tr>
+                    <td>One-shot, no memory</td>
+                    <td>Project context maintained</td>
+                </tr>
+                <tr>
+                    <td>User manages workflow</td>
+                    <td>Workflow automated</td>
+                </tr>
+                <tr>
+                    <td>"Here's code that might work"</td>
+                    <td>"Here's tested, deployable code"</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <h2>💡 Top Service Ideas</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>Service</th>
+                    <th>Pricing</th>
+                    <th>Why It Works</th>
+                </tr>
+                <tr>
+                    <td><strong>Competitive Intelligence</strong></td>
+                    <td>$500-2,000/mo</td>
+                    <td>SMBs need insights, recurring revenue</td>
+                </tr>
+                <tr>
+                    <td><strong>Grant Application Writing</strong></td>
+                    <td>10-15% success fee</td>
+                    <td>Clear ROI, $50B+ given annually</td>
+                </tr>
+                <tr>
+                    <td><strong>MVP Landing Page</strong></td>
+                    <td>$500-2,000 fixed</td>
+                    <td>Fast turnaround, easy to demonstrate</td>
+                </tr>
+                <tr>
+                    <td><strong>Micro-SaaS Validation</strong></td>
+                    <td>$500-1,000</td>
+                    <td>Indie hackers want fast validation</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>🚀 Go-To-Market Roadmap</h2>
+        <div class="card">
+            <h3>Phase 1: Validate (Month 1-3)</h3>
+            <ul>
+                <li>Pick 2-3 services to test</li>
+                <li>Get 10 paying customers</li>
+                <li>Build case studies</li>
+                <li><strong>Target: $3-5k/month</strong></li>
+            </ul>
+            
+            <h3>Phase 2: Scale (Month 3-6)</h3>
+            <ul>
+                <li>Double down on winners</li>
+                <li>Build referral system</li>
+                <li>Create productized packages</li>
+                <li><strong>Target: $10-15k/month</strong></li>
+            </ul>
+            
+            <h3>Phase 3: Productize (Month 6-12)</h3>
+            <ul>
+                <li>Turn best service into template/SaaS</li>
+                <li>Build email list (1000+)</li>
+                <li>Launch info product</li>
+                <li><strong>Target: $25-50k/month</strong></li>
+            </ul>
+        </div>
+        
+        <h2>⚠️ Risks & Mitigation</h2>
+        <div class="card">
+            <table>
+                <tr>
+                    <th>Risk</th>
+                    <th>Mitigation</th>
+                </tr>
+                <tr>
+                    <td>API Cost Overrun</td>
+                    <td>Fixed-scope packages, built-in buffer</td>
+                </tr>
+                <tr>
+                    <td>Quality Inconsistency</td>
+                    <td>Supervisor review, multi-agent consensus</td>
+                </tr>
+                <tr>
+                    <td>Client Expectation Mismatch</td>
+                    <td>Clear scope docs, under-promise</td>
+                </tr>
+                <tr>
+                    <td>API Dependency</td>
+                    <td>Multi-provider (already 3 agents)</td>
+                </tr>
+            </table>
+        </div>
+        
+        <h2>✅ Immediate Next Steps</h2>
+        <div class="highlight">
+            <strong>Week 1:</strong> Define first productized service, create pricing page, set up cost tracking<br>
+            <strong>Week 2:</strong> Find 3 beta customers, deliver + collect testimonials<br>
+            <strong>Week 3:</strong> Launch on IndieHackers, get first paid customer
+        </div>
+        
+        <div class="footer">
+            <p>🦐 Plan tổng hợp bởi <strong>Tôm Đại Hiệp</strong></p>
+            <p>Từ outputs của: Claude (Strategy) + Codex (Revenue) + Gemini (Creative)</p>
+            <p>Date: 2026-02-02</p>
+        </div>
+    </div>
+</body>
+</html>
